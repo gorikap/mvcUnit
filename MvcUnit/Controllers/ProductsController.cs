@@ -1,12 +1,13 @@
-﻿using System;
+using System;
 using System.Collections.Generic;
 using System.Data;
 using System.Data.Entity;
 using System.Linq;
 using System.Net;
 using System.Web;
-using System.Web.Mvc;
 using MvcUnit.Models;
+using Microsoft.AspNetCore.Mvc;
+
 
 namespace MvcUnit.Controllers
 {
@@ -41,7 +42,7 @@ namespace MvcUnit.Controllers
         // more details see https://go.microsoft.com/fwlink/?LinkId=317598.
         [HttpPost]
         [ValidateAntiForgeryToken]
-        public ActionResult Create([Bind(Include = "Id,Name,Category,Price")] Product product)
+        public ActionResult Create([Bind("Id,Name,Category,Price")] Product product)
         {
             if (ModelState.IsValid)
             {

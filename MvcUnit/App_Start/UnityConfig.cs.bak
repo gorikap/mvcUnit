@@ -4,9 +4,10 @@
 
 using MvcUnit.Models;
 using System.Web.Configuration;
-using System.Web.Mvc;
 using Unity;
 using Unity.Mvc5;
+using Microsoft.AspNetCore.Mvc;
+
 
 namespace MvcUnit
 {
